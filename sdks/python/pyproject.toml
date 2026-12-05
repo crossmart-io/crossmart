@@ -28,7 +28,7 @@ classifiers = [
 ]
 dependencies = [
   # The bounds the generated client supports (openapi-python-client 0.29).
-  "httpx>=0.23.1,<0.29.0",
+  "httpx>=0.23.1,<0.30.0",
   "attrs>=22.2.0",
 ]
 
